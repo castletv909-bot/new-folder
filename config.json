@@ -1,0 +1,52 @@
+{
+    "nope_captcha_key": "nc_live__SjKumyeqOwP1CNT3IeZJM0bM6hzlLI5",
+    "master_bot_token": "MTU2NjA3NzUwNTkwNTg5MzQ3Nw.GwiRXa.8Y295NRgOYQin8trt84RuCCKrbj6aMm5d6SZEM",
+    "prefix": "!",
+    "owner_ids": [
+        "1505065613192728636",
+        "1546693679660539977",
+        "1458799796297924719",
+        "1222232115027116173",
+        "1522255932405579818"
+    ],
+    "accounts": [
+        {
+            "alias": "Worker-2",
+            "token": "MTU1NjYyNzI4NTAxOTE5NzU2Ng.GlU0zW.aKDzn59e9gU7NE73qUkHjC2bLJD9pXOzrYAhIk",
+            "proxy": "",
+            "status": "idle",
+            "added_via_cmd": true
+        },
+        {
+            "alias": "Worker-3",
+            "token": "MTU1NjY4OTA0NjM5MzA2MTUyOQ.GhYPjb.EW5iF59VKr_BY2D5w6oHNafbqGo-6YbGvS8I00",
+            "proxy": "",
+            "status": "idle",
+            "added_via_cmd": true
+        },
+        {
+            "alias": "Worker-4",
+            "token": "MTU1NTgzMTIxMzI1NDUwODU3Ng.GPc1tK.v30bGPwMXunkPua7fAfu2nGMG2uLmnVsC6Nwbo",
+            "proxy": "",
+            "status": "idle",
+            "added_via_cmd": true
+        },
+        {
+            "alias": "Worker-5",
+            "token": "MTU1NDc2ODc4ODA0MDE4NzkyNQ.GQeZ3K.8TYIOT8soOIIwrSU8dfGTw_bnh3mSrNlJw66ls",
+            "proxy": "",
+            "status": "online",
+            "added_via_cmd": true
+        },
+        {
+            "alias": "Worker-6",
+            "token": "MTU1NjM2Mzk4MDI1MDAzMDIxMg.G2vbhw.Vpe6gaxNN6N408kUdxXvxgqUEhHoyAPl_Ojobo",
+            "proxy": "",
+            "status": "online",
+            "added_via_cmd": true
+        }
+    ],
+    "nonecap_key": "nc_live__SjKumyeqOwP1CNT3IeZJM0bM6hzlLI5",
+    "nonecap_url": "https://dashboard.nonecap.com",
+    "guild_id": "1562129145788375090"
+}
